@@ -22,7 +22,7 @@
 上传到 GitHub Pages 后，把下面这行换成你的真实链接：
 
 ```
-https://<你的用户名>.github.io/gesture-christmas-tree/
+https://inspiration-smuggler.github.io/gesture-christmas-tree/
 ```
 
 > 注意：手势要用摄像头，浏览器只允许在 **https 链接**或本机 localhost 下调用摄像头，直接双击打开本地文件玩不了手势（按钮玩法不受影响）。手机请用 **Safari / Chrome** 打开链接，不要在微信、抖音等 App 的内置浏览器里打开（内置浏览器会拦截摄像头）。
